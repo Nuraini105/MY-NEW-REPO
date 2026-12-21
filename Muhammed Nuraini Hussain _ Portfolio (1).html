@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Muhammed Nuraini Hussain | Portfolio</title>
+<meta name="claude:search" content="Portfolio website for Muhammed Nuraini Hussain, an engineering graduate moving into software. Pages for home, about, skills, volunteering, projects and contact, with a rotating 3D block structure and tilting cards.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef3f9;--card:#fff;--ink:#0e2341;--soft:#4a5d7a;--line:#1d5fa8;--hot:#c2540a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1c35;--card:#132a4b;--ink:#eaf2ff;--soft:#a9bddb;--line:#6fc3ff;--hot:#ff9442;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1c35;--card:#132a4b;--ink:#eaf2ff;--soft:#a9bddb;--line:#6fc3ff;--hot:#ff9442;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font:18px/1.6 'Source Sans 3',sans-serif;color:var(--ink);background:var(--bg) linear-gradient(color-mix(in srgb,var(--line) 12%,transparent) 1px,transparent 1px) 0 0/32px 32px;min-height:100vh}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.08}
+h1{font-size:clamp(2.6rem,7vw,5rem)}h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:24px}h3{font-size:1.35rem;margin-bottom:8px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:2px solid var(--line);display:flex;flex-wrap:wrap;gap:4px;justify-content:center;padding:10px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:6px 14px;transition:.25s}
+nav a:hover,nav a[aria-current]{background:var(--ink);color:var(--bg);transform:translateY(-2px)}
+main{max-width:1040px;margin:auto;padding:48px 22px;perspective:1200px}
+section{display:none}section.on{display:block;animation:turn .6s ease}
+@keyframes turn{from{opacity:0;transform:rotateY(-12deg) translateX(40px)}}
+p{max-width:65ch;color:var(--soft);margin-bottom:14px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;min-height:65vh}
+.btn{display:inline-block;margin:8px 10px 0 0;padding:12px 22px;border:2px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none;box-shadow:6px 6px 0 var(--hot);transition:.2s}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--hot)}
+.scene{height:320px;display:grid;place-items:center;perspective:900px}
+.rig{position:relative;width:0;height:0;transform-style:preserve-3d;transition:transform .2s}
+.spin{transform-style:preserve-3d;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotateY(360deg)}}
+.cube{position:absolute;width:80px;height:80px;left:-40px;top:-40px;transform-style:preserve-3d}
+.cube i{position:absolute;inset:0;border:2px solid var(--line);background:color-mix(in srgb,var(--line) 14%,transparent);transform:rotateY(var(--y,0deg)) rotateX(var(--x,0deg)) translateZ(40px)}
+.cube.h i{border-color:var(--hot);background:color-mix(in srgb,var(--hot) 35%,transparent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--card);border-top:6px solid var(--line);padding:24px;transition:transform .15s,box-shadow .3s;transform-style:preserve-3d}
+.card:hover{box-shadow:0 22px 34px color-mix(in srgb,var(--line) 35%,transparent)}
+.card h3{transform:translateZ(30px)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.tags li{border:1.5px solid var(--line);padding:4px 12px;transition:.25s}
+.tags li:hover{background:var(--hot);border-color:var(--hot);color:var(--bg);transform:translateY(-4px) rotate(-2deg)}
+.time{border-left:3px solid var(--line);padding-left:22px;margin-bottom:30px;transition:.25s}
+.time:hover{border-color:var(--hot);transform:translateX(6px)}
+a{color:var(--line)}a:focus-visible{outline:3px solid var(--hot)}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav><a href="#home">Home</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#volunteering">Volunteering</a><a href="#projects">My projects</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home"><div class="hero"><div>
+<h1>Muhammed Nuraini Hussain</h1>
+<p style="font-size:1.3rem;margin-top:18px">Engineering graduate moving into software. I bring site-tested problem solving, clear documentation and team leadership.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="scene" aria-hidden="true"><div class="rig" id="rig"><div class="spin" id="spin"></div></div></div></div></section>
+
+<section id="about"><h2>About me</h2>
+<p>I studied Civil Engineering at Ahmadu Bello University, Zaria, graduating with a B.Eng in 2025. I am now working towards an entry-level software engineering role.</p>
+<p>I am a COREN Registered Pupil Engineer and a Graduate Member of the Nigerian Society of Engineers. I speak English, Arabic, Yoruba and Nupe.</p>
+<h3 style="margin:32px 0 16px">Experience</h3>
+<div class="time"><h3>Civil Engineering Support</h3><p>Civil Engineering Consultancy, Ilorin. August 2025 to present. Site supervision support, progress reporting and records.</p></div>
+<div class="time"><h3>Industrial Trainee</h3><p>BUA PLC, Lasuco Sugar Processing Plant, Lafiagi. June to November 2023. Inspections, documentation and troubleshooting support.</p></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Problem solving</h3><ul class="tags"><li>Troubleshooting support</li><li>Quality control</li><li>Learning agility</li></ul></div>
+<div class="card"><h3>Working with teams</h3><ul class="tags"><li>Team leadership</li><li>Communication</li><li>Cross-functional coordination</li><li>Progress reporting</li></ul></div>
+<div class="card"><h3>Tools and documentation</h3><ul class="tags"><li>Technical documentation</li><li>Microsoft Excel</li><li>Microsoft Word</li><li>AutoCAD (basic)</li></ul></div></div></section>
+
+<section id="volunteering"><h2>Volunteering and community service</h2><div class="grid">
+<div class="card"><h3>CDS Group President</h3><p>NYSC Inyi/Awlaw, Enugu State. June 2025 to July 2026.</p><p>Led a diverse team, assigned responsibilities and tracked activities against objectives.</p></div>
+<div class="card"><h3>Cottage hospital renovation</h3><p>Inyi, Enugu State.</p><p>Spearheaded planning and delivery, mobilising resources under tight constraints to improve local healthcare facilities.</p></div>
+<div class="card"><h3>Community coordination</h3><p>Kept corps members, volunteers and community stakeholders aligned on milestones, with attention to safety on site.</p></div></div></section>
+
+<section id="projects"><h2>My projects</h2><div class="grid">
+<div class="card"><h3>Cottage hospital renovation</h3><p>A community civil works project I coordinated, from planning and resources to on-site delivery.</p></div>
+<div class="card"><h3>Software project</h3><p>Coming soon.</p></div></div></section>
+
+<section id="contact"><h2>Contact me</h2><p>Open to entry-level software roles, and willing to relocate.</p>
+<p>Ilorin, Kwara State, Nigeria</p>
+<a class="btn" href="mailto:hussainmuhammed2580@gmail.com">Email me</a><a class="btn" href="https://wa.me/2348163541963" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="tel:+2348133356654">Call</a>
+<p style="margin-top:24px">hussainmuhammed2580@gmail.com<br>08163541963 / 08133356654</p></section>
+</main>
+<script>
+const spin=document.getElementById('spin'),rig=document.getElementById('rig');
+[[-1,1,0],[0,1,0],[1,1,0],[0,1,-1],[0,1,1],[-1,0,0],[0,0,0],[0,-1,0,1]].forEach(([x,y,z,h])=>{
+const c=document.createElement('div');c.className='cube'+(h?' h':'');c.style.transform=`translate3d(${x*84}px,${y*84}px,${z*84}px)`;
+c.innerHTML=[[0],[90],[180],[270],[0,90],[0,-90]].map(([a,b=0])=>`<i style="--y:${a}deg;--x:${b}deg"></i>`).join('');spin.append(c)});
+let mx=0;rig.style.transform='rotateX(-22deg)';
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;rig.style.transform=`rotateX(${-22-(e.clientY/innerHeight-.5)*20}deg) rotateY(${mx*30}deg)`});
+document.querySelectorAll('.card').forEach(c=>{
+c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.transform=`perspective(800px) rotateY(${((e.clientX-r.left)/r.width-.5)*12}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*12}deg)`};
+c.onpointerleave=()=>c.style.transform=''});
+function show(){const id=document.getElementById(location.hash.slice(1))?location.hash.slice(1):'home';
+document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script>
+</body></html>
